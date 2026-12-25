@@ -37,8 +37,8 @@ section { min-height: auto; padding: 7.5rem max(7%, calc((100% - 1120px) / 2)); 
 .btn { display: inline-block; border-radius: 6px; padding: .65rem 1.25rem; color: var(--ink); background: transparent; }
 .btn.primary { background: var(--ink); color: white; border-color: var(--ink); }
 .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
-.socials { display: flex; gap: 1rem; margin-top: .35rem; }
-.socials i { color: var(--ink); font-size: 1.45rem; cursor: pointer; transition: .2s ease; }
+.socials { display: flex;align-items: center; align-items: center; justify-content: center; gap: 1rem; margin-top: .35rem; }
+.socials i { color: white; font-size: 1.45rem; cursor: pointer; transition: .2s ease; }
 .socials i:hover { color: var(--accent); transform: translateY(-3px); }
 .section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 2.5rem; border-bottom: 1px solid var(--line); padding-bottom: 1rem; }
 .section-title { font-family: 'Playfair Display', serif; font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1; font-weight: 700; }
